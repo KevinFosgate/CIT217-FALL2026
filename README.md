@@ -1,2 +1,3 @@
-# CIT217-FALL2026
-Repository for all things related to CIT217 CCAC course taken Fall of 2026
+# CIT217 Computer Organization
+# Fall 2026
+This repository contains my work for CIT-217
